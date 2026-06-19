@@ -1,0 +1,80 @@
+/* Import Quicksand from Google Fonts (must precede @tailwind directives) */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Colors */
+  --yolo-color-primary: #4a90e2;
+  --yolo-color-primary-hover: #357abd;
+  --yolo-color-primary-foreground: #ffffff;
+  --yolo-color-secondary: #e7f3ff;
+  --yolo-color-secondary-hover: #d0e8ff;
+  --yolo-color-secondary-foreground: #364b69;
+  --yolo-color-destructive: #d83f0d;
+  --yolo-color-destructive-foreground: #ffffff;
+  --yolo-color-success: #11db25;
+  --yolo-color-success-foreground: #ffffff;
+  --yolo-color-warning: #edbd14;
+  --yolo-color-warning-foreground: #ffffff;
+  --yolo-color-background: #ffffff;
+  --yolo-color-surface: #f1f1f1;
+  --yolo-color-border: #c7d2df;
+  --yolo-color-foreground: #364b69;
+  --yolo-color-muted: #94a0af;
+
+  /* Typography */
+  --yolo-font-family-sans: Quicksand, sans-serif;
+  --yolo-font-family-mono: 'JetBrains Mono', monospace;
+  --yolo-font-size-xs: 0.75rem;
+  --yolo-font-size-sm: 0.875rem;
+  --yolo-font-size-base: 1rem;
+  --yolo-font-size-lg: 1.125rem;
+  --yolo-font-size-xl: 1.25rem;
+  --yolo-font-size-2xl: 1.5rem;
+  --yolo-font-size-3xl: 1.875rem;
+  --yolo-font-weight-normal: 400;
+  --yolo-font-weight-medium: 500;
+  --yolo-font-weight-semibold: 600;
+  --yolo-font-weight-bold: 700;
+  --yolo-line-height-tight: 1.25;
+  --yolo-line-height-normal: 1.5;
+  --yolo-line-height-relaxed: 1.75;
+
+  /* Spacing */
+  --yolo-spacing-1: 0.25rem;
+  --yolo-spacing-2: 0.5rem;
+  --yolo-spacing-3: 0.75rem;
+  --yolo-spacing-4: 1rem;
+  --yolo-spacing-5: 1.25rem;
+  --yolo-spacing-6: 1.5rem;
+  --yolo-spacing-8: 2rem;
+  --yolo-spacing-10: 2.5rem;
+  --yolo-spacing-12: 3rem;
+  --yolo-spacing-16: 4rem;
+
+  /* Radius */
+  --yolo-radius-sm: 0.25rem;
+  --yolo-radius-md: 0.75rem;
+  --yolo-radius-lg: 1rem;
+  --yolo-radius-xl: 1.5rem;
+  --yolo-radius-full: 9999px;
+
+  /* Shadows */
+  --yolo-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --yolo-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --yolo-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+  /* Durations */
+  --yolo-duration-fast: 100ms;
+  --yolo-duration-normal: 200ms;
+  --yolo-duration-slow: 300ms;
+}
+
+[data-yolo-provider] {
+  font-family: var(--yolo-font-family-sans);
+  color: var(--yolo-color-foreground);
+  background-color: var(--yolo-color-background);
+}

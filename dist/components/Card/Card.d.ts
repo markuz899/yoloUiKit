@@ -1,0 +1,23 @@
+import { default as React } from 'react';
+
+export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
+    /** Adds a hover shadow effect */
+    hoverable?: boolean;
+}
+export declare function Card({ className, hoverable, ...props }: CardProps): import("react/jsx-runtime").JSX.Element;
+export interface CardHeaderProps extends React.HTMLAttributes<HTMLDivElement> {
+}
+export declare function CardHeader({ className, ...props }: CardHeaderProps): import("react/jsx-runtime").JSX.Element;
+export interface CardTitleProps extends React.HTMLAttributes<HTMLHeadingElement> {
+}
+export declare function CardTitle({ className, ...props }: CardTitleProps): import("react/jsx-runtime").JSX.Element;
+export interface CardDescriptionProps extends React.HTMLAttributes<HTMLParagraphElement> {
+}
+export declare function CardDescription({ className, ...props }: CardDescriptionProps): import("react/jsx-runtime").JSX.Element;
+export interface CardContentProps extends React.HTMLAttributes<HTMLDivElement> {
+}
+export declare function CardContent({ className, ...props }: CardContentProps): import("react/jsx-runtime").JSX.Element;
+export interface CardFooterProps extends React.HTMLAttributes<HTMLDivElement> {
+}
+export declare function CardFooter({ className, ...props }: CardFooterProps): import("react/jsx-runtime").JSX.Element;
+//# sourceMappingURL=Card.d.ts.map

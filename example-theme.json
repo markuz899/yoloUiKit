@@ -1,0 +1,42 @@
+{
+  "_comment": "Tema di default basato sul Figma Yolo_DS NEW. Tutti i campi sono opzionali.",
+  "colors": {
+    "primary": {
+      "DEFAULT": "#4a90e2",
+      "hover": "#357abd",
+      "foreground": "#ffffff"
+    },
+    "secondary": {
+      "DEFAULT": "#e7f3ff",
+      "hover": "#d0e8ff",
+      "foreground": "#364b69"
+    },
+    "destructive": {
+      "DEFAULT": "#d83f0d",
+      "foreground": "#ffffff"
+    },
+    "success": {
+      "DEFAULT": "#11db25",
+      "foreground": "#ffffff"
+    },
+    "warning": {
+      "DEFAULT": "#edbd14",
+      "foreground": "#ffffff"
+    },
+    "background": "#ffffff",
+    "surface": "#f1f1f1",
+    "border": "#c7d2df",
+    "foreground": "#364b69",
+    "muted": "#94a0af"
+  },
+  "typography": {
+    "fontFamily": {
+      "sans": "Quicksand, sans-serif"
+    }
+  },
+  "radius": {
+    "md": "0.75rem",
+    "lg": "1rem",
+    "full": "9999px"
+  }
+}
